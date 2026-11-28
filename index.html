@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinkedIn Junior | Code 4 Hood (Prototype)</title>
+  <meta name="description" content="A youth career readiness hub from Code 4 Hood: explore careers, find opportunities, build skills. Prototype with demonstration data." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="demo-banner" role="note">
+    <strong>Prototype</strong> All listings, events and profiles shown are demonstration examples, not active opportunities. The form does not send or store any information.
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">C4H</span>
+        <span class="brand-text">
+          <span class="brand-name" data-config="productName">LinkedIn Junior</span>
+          <span class="brand-sub">by <span data-config="orgName">Code 4 Hood</span></span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#/opportunities" data-nav="opportunities">Opportunities</a>
+        <a href="#/careers" data-nav="careers">Careers</a>
+        <a href="#/resources" data-nav="resources">Skills</a>
+        <a href="#/events" data-nav="events">Workshops</a>
+        <a href="#/profile" data-nav="profile">Profile Preview</a>
+        <a href="#/interest" class="btn btn-primary btn-sm" data-nav="interest">Get Involved</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand"><span data-config="productName">LinkedIn Junior</span></p>
+        <p class="muted">A youth career readiness prototype from <span data-config="orgName">Code 4 Hood</span>. Working project name only. Not affiliated with or endorsed by LinkedIn.</p>
+      </div>
+      <div>
+        <p class="footer-head">Explore</p>
+        <a href="#/opportunities">Opportunities</a>
+        <a href="#/careers">Career Pathways</a>
+        <a href="#/resources">Skill Builder</a>
+        <a href="#/events">Workshops</a>
+      </div>
+      <div>
+        <p class="footer-head">About</p>
+        <a href="#/interest">Interest Form</a>
+        <a href="#/roadmap">Product Roadmap</a>
+        <a href="#/safety">Privacy &amp; Safety</a>
+      </div>
+    </div>
+    <div class="container footer-bottom muted">Prototype v0.1 · November 2026 · Demonstration data only</div>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" data-close aria-label="Close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Configuration and content. Edit files in js/data to update listings. -->
+  <script src="js/config.js"></script>
+  <script src="js/data/opportunities.js"></script>
+  <script src="js/data/careers.js"></script>
+  <script src="js/data/resources.js"></script>
+  <script src="js/data/events.js"></script>
+  <script src="js/data/profile.js"></script>
+  <!-- Application -->
+  <script src="js/icons.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
